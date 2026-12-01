@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-01",
   "fecha_ayer": "2026-11-30",
-  "actualizado_a_las": "03:40 PM",
+  "actualizado_a_las": "06:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -359,8 +359,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Dominicanas",
       "tanda": "Tarde",
       "hora": "6:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        58,
+        50,
+        19
+      ]
     },
     {
       "id": "anguila_6pm",
@@ -368,8 +372,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Anguila",
       "tanda": "Tarde",
       "hora": "6:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        44,
+        78,
+        67
+      ]
     },
     {
       "id": "quiniela_loteka",
@@ -450,9 +458,9 @@ window.DATOS_LOTOPRO = {
       "37",
       "85"
     ],
-    "presion_acumulada_pct": 81.0,
+    "presion_acumulada_pct": 84.2,
     "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "10 / 20",
+    "sorteos_evaluados": "12 / 20",
     "ecos_detectados": [
       {
         "numero": "63",
@@ -519,6 +527,26 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           }
         ]
+      },
+      {
+        "numero": "67",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "New York 2:30 PM (3ra) ➔ Anguila 6:00 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Anguila 6:00 PM",
+            "id": "anguila_6pm",
+            "pos": "3ra",
+            "premio_index": 3
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
@@ -527,6 +555,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "37",
         "tipo": "Flanco Vecino (±1)",
         "impacto": "El 38 vibró en 1 sorteo(s), empujando al 37"
+      },
+      {
+        "numero_disparador": "58",
+        "objetivo_presionado": "85",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 58 rompió hoy, activando tracción directa hacia el 85"
       }
     ],
     "top4_estrategicas": [
@@ -721,7 +755,7 @@ window.DATOS_LOTOPRO = {
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [37 × 85] en 1ra, la presión acumulada alcanza el 81.0%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [37 × 85] en 1ra, la presión acumulada alcanza el 84.2%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   },
   "radar_vaiven_top6": {
     "activo": true,
@@ -729,9 +763,9 @@ window.DATOS_LOTOPRO = {
       "37",
       "85"
     ],
-    "presion_acumulada_pct": 81.0,
+    "presion_acumulada_pct": 84.2,
     "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "10 / 20",
+    "sorteos_evaluados": "12 / 20",
     "ecos_detectados": [
       {
         "numero": "63",
@@ -798,6 +832,26 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           }
         ]
+      },
+      {
+        "numero": "67",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "New York 2:30 PM (3ra) ➔ Anguila 6:00 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Anguila 6:00 PM",
+            "id": "anguila_6pm",
+            "pos": "3ra",
+            "premio_index": 3
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
@@ -806,6 +860,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "37",
         "tipo": "Flanco Vecino (±1)",
         "impacto": "El 38 vibró en 1 sorteo(s), empujando al 37"
+      },
+      {
+        "numero_disparador": "58",
+        "objetivo_presionado": "85",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 58 rompió hoy, activando tracción directa hacia el 85"
       }
     ],
     "top4_estrategicas": [
@@ -1000,6 +1060,6 @@ window.DATOS_LOTOPRO = {
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [37 × 85] en 1ra, la presión acumulada alcanza el 81.0%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [37 × 85] en 1ra, la presión acumulada alcanza el 84.2%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   }
 };
