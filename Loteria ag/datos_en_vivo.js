@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-11-30",
   "fecha_ayer": "2026-11-29",
-  "actualizado_a_las": "11:00 PM",
+  "actualizado_a_las": "11:40 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -481,8 +481,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Extranjeras",
       "tanda": "Noche",
       "hora": "10:30 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        71,
+        26,
+        64
+      ]
     }
   ],
   "radar_vaiven_top4": {
@@ -493,7 +497,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "19 / 20",
+    "sorteos_evaluados": "20 / 20",
     "ecos_detectados": [
       {
         "numero": "73",
@@ -582,6 +586,26 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
+        "numero": "26",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Quiniela Real 1:00 PM (2da) ➔ New York 10:30 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "Quiniela Real 1:00 PM",
+            "id": "quiniela_real",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
         "numero": "68",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -598,6 +622,26 @@ window.DATOS_LOTOPRO = {
             "id": "anguila_6pm",
             "pos": "2da",
             "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "71",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 1:00 PM (3ra) ➔ New York 10:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Anguila 1:00 PM",
+            "id": "anguila_1pm",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
+            "pos": "1ra",
+            "premio_index": 1
           }
         ]
       },
@@ -728,6 +772,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "03",
         "tipo": "Flanco Vecino (±1)",
         "impacto": "El 02 vibró en 2 sorteo(s), empujando al 03"
+      },
+      {
+        "numero_disparador": "64",
+        "objetivo_presionado": "65",
+        "tipo": "Encierro Armónico (Sándwich)",
+        "impacto": "El 64 vibró en 1 sorteo(s), encerrando al 65"
       }
     ],
     "top4_estrategicas": [
@@ -948,7 +998,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "19 / 20",
+    "sorteos_evaluados": "20 / 20",
     "ecos_detectados": [
       {
         "numero": "73",
@@ -1037,6 +1087,26 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
+        "numero": "26",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Quiniela Real 1:00 PM (2da) ➔ New York 10:30 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "Quiniela Real 1:00 PM",
+            "id": "quiniela_real",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
         "numero": "68",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1053,6 +1123,26 @@ window.DATOS_LOTOPRO = {
             "id": "anguila_6pm",
             "pos": "2da",
             "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "71",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 1:00 PM (3ra) ➔ New York 10:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Anguila 1:00 PM",
+            "id": "anguila_1pm",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
+            "pos": "1ra",
+            "premio_index": 1
           }
         ]
       },
@@ -1183,6 +1273,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "03",
         "tipo": "Flanco Vecino (±1)",
         "impacto": "El 02 vibró en 2 sorteo(s), empujando al 03"
+      },
+      {
+        "numero_disparador": "64",
+        "objetivo_presionado": "65",
+        "tipo": "Encierro Armónico (Sándwich)",
+        "impacto": "El 64 vibró en 1 sorteo(s), encerrando al 65"
       }
     ],
     "top4_estrategicas": [
