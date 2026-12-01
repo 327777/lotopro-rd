@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-11-30",
   "fecha_ayer": "2026-11-29",
-  "actualizado_a_las": "10:00 PM",
+  "actualizado_a_las": "11:00 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -468,8 +468,12 @@
       "categoria": "Extranjeras",
       "tanda": "Noche",
       "hora": "10:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        23,
+        91,
+        87
+      ]
     },
     {
       "id": "ny_noche",
@@ -489,7 +493,7 @@
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "18 / 20",
+    "sorteos_evaluados": "19 / 20",
     "ecos_detectados": [
       {
         "numero": "73",
@@ -692,6 +696,26 @@
           {
             "loteria": "Lotería Nacional 9:00 PM",
             "id": "loteria_nacional",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "23",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Quiniela Leidsa 8:55 PM (1ra) ➔ Florida 10:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Quiniela Leidsa 8:55 PM",
+            "id": "quiniela_leidsa",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
             "pos": "1ra",
             "premio_index": 1
           }
@@ -924,7 +948,7 @@
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "18 / 20",
+    "sorteos_evaluados": "19 / 20",
     "ecos_detectados": [
       {
         "numero": "73",
@@ -1127,6 +1151,26 @@
           {
             "loteria": "Lotería Nacional 9:00 PM",
             "id": "loteria_nacional",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "23",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Quiniela Leidsa 8:55 PM (1ra) ➔ Florida 10:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Quiniela Leidsa 8:55 PM",
+            "id": "quiniela_leidsa",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
             "pos": "1ra",
             "premio_index": 1
           }
