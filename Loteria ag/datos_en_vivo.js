@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-01",
   "fecha_ayer": "2026-11-30",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        47,
-        59,
-        60
+        62,
+        52,
+        98
       ]
     },
     {
@@ -605,6 +605,26 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
+        "numero": "52",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Primera 12:00 PM (2da) ➔ LoteDom 12:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "La Primera 12:00 PM",
+            "id": "la_primera_dia",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
         "numero": "55",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -779,9 +799,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          47,
-          59,
-          60
+          62,
+          52,
+          98
         ],
         "aciertos": []
       },
@@ -883,9 +903,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          47,
-          59,
-          60
+          62,
+          52,
+          98
         ],
         "aciertos": []
       },
@@ -1038,6 +1058,26 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
+        "numero": "52",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Primera 12:00 PM (2da) ➔ LoteDom 12:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "La Primera 12:00 PM",
+            "id": "la_primera_dia",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
         "numero": "55",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1212,9 +1252,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          47,
-          59,
-          60
+          62,
+          52,
+          98
         ],
         "aciertos": []
       },
@@ -1316,9 +1356,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          47,
-          59,
-          60
+          62,
+          52,
+          98
         ],
         "aciertos": []
       },
