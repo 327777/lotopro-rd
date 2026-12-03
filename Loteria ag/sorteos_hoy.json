@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-12-02",
   "fecha_ayer": "2026-12-01",
-  "actualizado_a_las": "08:00 PM",
+  "actualizado_a_las": "08:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -392,8 +392,8 @@
       "hora": "7:55 PM",
       "estado": "finalizado",
       "premios": [
-        4,
-        66,
+        86,
+        43,
         39
       ]
     },
@@ -608,26 +608,6 @@
         ]
       },
       {
-        "numero": "04",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "New Jersey 1:00 PM (1ra) ➔ Quiniela Loteka 7:55 PM (1ra)",
-        "loterias": [
-          {
-            "loteria": "New Jersey 1:00 PM",
-            "id": "new_jersey_dia",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
-            "pos": "1ra",
-            "premio_index": 1
-          }
-        ]
-      },
-      {
         "numero": "21",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -656,6 +636,12 @@
         "impacto": "El 84 vibró en 1 sorteo(s), encerrando al 85"
       },
       {
+        "numero_disparador": "86",
+        "objetivo_presionado": "85",
+        "tipo": "Encierro Armónico (Sándwich)",
+        "impacto": "El 86 vibró en 1 sorteo(s), encerrando al 85"
+      },
+      {
         "numero_disparador": "82",
         "objetivo_presionado": "28",
         "tipo": "Revés Espejo (Virado en 1ra)",
@@ -674,8 +660,8 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          4,
-          66,
+          86,
+          43,
           39
         ],
         "aciertos": []
@@ -776,8 +762,8 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          4,
-          66,
+          86,
+          43,
           39
         ],
         "aciertos": []
@@ -1011,26 +997,6 @@
         ]
       },
       {
-        "numero": "04",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "New Jersey 1:00 PM (1ra) ➔ Quiniela Loteka 7:55 PM (1ra)",
-        "loterias": [
-          {
-            "loteria": "New Jersey 1:00 PM",
-            "id": "new_jersey_dia",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
-            "pos": "1ra",
-            "premio_index": 1
-          }
-        ]
-      },
-      {
         "numero": "21",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1059,6 +1025,12 @@
         "impacto": "El 84 vibró en 1 sorteo(s), encerrando al 85"
       },
       {
+        "numero_disparador": "86",
+        "objetivo_presionado": "85",
+        "tipo": "Encierro Armónico (Sándwich)",
+        "impacto": "El 86 vibró en 1 sorteo(s), encerrando al 85"
+      },
+      {
         "numero_disparador": "82",
         "objetivo_presionado": "28",
         "tipo": "Revés Espejo (Virado en 1ra)",
@@ -1077,8 +1049,8 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          4,
-          66,
+          86,
+          43,
           39
         ],
         "aciertos": []
@@ -1179,8 +1151,8 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          4,
-          66,
+          86,
+          43,
           39
         ],
         "aciertos": []
