@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-12-04",
   "fecha_ayer": "2026-12-03",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:00 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        1,
-        40,
-        10
+        98,
+        5,
+        49
       ]
     },
     {
@@ -487,6 +487,26 @@
     "sorteos_evaluados": "18 / 20",
     "ecos_detectados": [
       {
+        "numero": "98",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (1ra) ➔ Anguila 1:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Anguila 1:00 PM",
+            "id": "anguila_1pm",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "16",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -669,10 +689,22 @@
     ],
     "presiones_vectoriales": [
       {
+        "numero_disparador": "49",
+        "objetivo_presionado": "50",
+        "tipo": "Flanco Vecino (±1)",
+        "impacto": "El 49 vibró en 1 sorteo(s), empujando al 50"
+      },
+      {
         "numero_disparador": "28",
         "objetivo_presionado": "27",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 28 vibró en 1 sorteo(s), encerrando al 27"
+      },
+      {
+        "numero_disparador": "05",
+        "objetivo_presionado": "50",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 05 rompió hoy, activando tracción directa hacia el 50"
       },
       {
         "numero_disparador": "72",
@@ -761,9 +793,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          1,
-          40,
-          10
+          98,
+          5,
+          49
         ],
         "aciertos": []
       },
@@ -865,9 +897,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          1,
-          40,
-          10
+          98,
+          5,
+          49
         ],
         "aciertos": []
       },
@@ -902,6 +934,26 @@
     "sorteos_evaluados": "18 / 20",
     "ecos_detectados": [
       {
+        "numero": "98",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (1ra) ➔ Anguila 1:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Anguila 1:00 PM",
+            "id": "anguila_1pm",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "16",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1084,10 +1136,22 @@
     ],
     "presiones_vectoriales": [
       {
+        "numero_disparador": "49",
+        "objetivo_presionado": "50",
+        "tipo": "Flanco Vecino (±1)",
+        "impacto": "El 49 vibró en 1 sorteo(s), empujando al 50"
+      },
+      {
         "numero_disparador": "28",
         "objetivo_presionado": "27",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 28 vibró en 1 sorteo(s), encerrando al 27"
+      },
+      {
+        "numero_disparador": "05",
+        "objetivo_presionado": "50",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 05 rompió hoy, activando tracción directa hacia el 50"
       },
       {
         "numero_disparador": "72",
@@ -1176,9 +1240,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          1,
-          40,
-          10
+          98,
+          5,
+          49
         ],
         "aciertos": []
       },
@@ -1280,9 +1344,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          1,
-          40,
-          10
+          98,
+          5,
+          49
         ],
         "aciertos": []
       },
