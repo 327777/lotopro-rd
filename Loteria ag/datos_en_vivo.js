@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-06",
   "fecha_ayer": "2026-12-05",
-  "actualizado_a_las": "09:07 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        37,
-        1,
-        40
+        80,
+        19,
+        62
       ]
     },
     {
@@ -487,32 +487,6 @@ window.DATOS_LOTOPRO = {
     "sorteos_evaluados": "18 / 20",
     "ecos_detectados": [
       {
-        "numero": "37",
-        "repeticiones": 3,
-        "tipo": "Cadena Ondular Expansiva",
-        "detalle": "LoteDom 12:00 PM (1ra) ➔ Gana Más 2:30 PM (2da) ➔ New York 2:30 PM (1ra)",
-        "loterias": [
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "Gana Más 2:30 PM",
-            "id": "gana_mas",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "New York 2:30 PM",
-            "id": "ny_tarde",
-            "pos": "1ra",
-            "premio_index": 1
-          }
-        ]
-      },
-      {
         "numero": "81",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
@@ -579,10 +553,10 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "40",
+        "numero": "62",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
-        "detalle": "LoteDom 12:00 PM (3ra) ➔ La Primera 8:00 PM (2da)",
+        "detalle": "LoteDom 12:00 PM (3ra) ➔ Quiniela Leidsa 8:55 PM (2da)",
         "loterias": [
           {
             "loteria": "LoteDom 12:00 PM",
@@ -591,8 +565,8 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           },
           {
-            "loteria": "La Primera 8:00 PM",
-            "id": "primera_noche",
+            "loteria": "Quiniela Leidsa 8:55 PM",
+            "id": "quiniela_leidsa",
             "pos": "2da",
             "premio_index": 2
           }
@@ -713,6 +687,26 @@ window.DATOS_LOTOPRO = {
           {
             "loteria": "Anguila 6:00 PM",
             "id": "anguila_6pm",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "37",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Gana Más 2:30 PM (2da) ➔ New York 2:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Gana Más 2:30 PM",
+            "id": "gana_mas",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
             "pos": "1ra",
             "premio_index": 1
           }
@@ -853,9 +847,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          37,
-          1,
-          40
+          80,
+          19,
+          62
         ],
         "aciertos": []
       },
@@ -957,9 +951,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          37,
-          1,
-          40
+          80,
+          19,
+          62
         ],
         "aciertos": []
       },
@@ -994,32 +988,6 @@ window.DATOS_LOTOPRO = {
     "sorteos_evaluados": "18 / 20",
     "ecos_detectados": [
       {
-        "numero": "37",
-        "repeticiones": 3,
-        "tipo": "Cadena Ondular Expansiva",
-        "detalle": "LoteDom 12:00 PM (1ra) ➔ Gana Más 2:30 PM (2da) ➔ New York 2:30 PM (1ra)",
-        "loterias": [
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "Gana Más 2:30 PM",
-            "id": "gana_mas",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "New York 2:30 PM",
-            "id": "ny_tarde",
-            "pos": "1ra",
-            "premio_index": 1
-          }
-        ]
-      },
-      {
         "numero": "81",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
@@ -1086,10 +1054,10 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "40",
+        "numero": "62",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
-        "detalle": "LoteDom 12:00 PM (3ra) ➔ La Primera 8:00 PM (2da)",
+        "detalle": "LoteDom 12:00 PM (3ra) ➔ Quiniela Leidsa 8:55 PM (2da)",
         "loterias": [
           {
             "loteria": "LoteDom 12:00 PM",
@@ -1098,8 +1066,8 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           },
           {
-            "loteria": "La Primera 8:00 PM",
-            "id": "primera_noche",
+            "loteria": "Quiniela Leidsa 8:55 PM",
+            "id": "quiniela_leidsa",
             "pos": "2da",
             "premio_index": 2
           }
@@ -1220,6 +1188,26 @@ window.DATOS_LOTOPRO = {
           {
             "loteria": "Anguila 6:00 PM",
             "id": "anguila_6pm",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "37",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Gana Más 2:30 PM (2da) ➔ New York 2:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Gana Más 2:30 PM",
+            "id": "gana_mas",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
             "pos": "1ra",
             "premio_index": 1
           }
@@ -1360,9 +1348,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          37,
-          1,
-          40
+          80,
+          19,
+          62
         ],
         "aciertos": []
       },
@@ -1464,9 +1452,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          37,
-          1,
-          40
+          80,
+          19,
+          62
         ],
         "aciertos": []
       },
