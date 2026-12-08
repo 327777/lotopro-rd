@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-07",
   "fecha_ayer": "2026-12-06",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -262,9 +262,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        22,
-        75,
-        49
+        44,
+        33,
+        17
       ]
     },
     {
@@ -826,9 +826,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          75,
-          49
+          44,
+          33,
+          17
         ],
         "aciertos": []
       },
@@ -932,9 +932,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          75,
-          49
+          44,
+          33,
+          17
         ],
         "aciertos": []
       },
@@ -1303,9 +1303,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          75,
-          49
+          44,
+          33,
+          17
         ],
         "aciertos": []
       },
@@ -1409,9 +1409,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          75,
-          49
+          44,
+          33,
+          17
         ],
         "aciertos": []
       },
