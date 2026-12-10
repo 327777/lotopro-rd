@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-09",
   "fecha_ayer": "2026-12-08",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        16,
-        44,
-        5
+        11,
+        35,
+        60
       ]
     },
     {
@@ -487,32 +487,6 @@ window.DATOS_LOTOPRO = {
     "sorteos_evaluados": "18 / 20",
     "ecos_detectados": [
       {
-        "numero": "16",
-        "repeticiones": 3,
-        "tipo": "Cadena Ondular Expansiva",
-        "detalle": "Anguila 10:00 AM (2da) ➔ LoteDom 12:00 PM (1ra) ➔ New Jersey 1:00 PM (2da)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "New Jersey 1:00 PM",
-            "id": "new_jersey_dia",
-            "pos": "2da",
-            "premio_index": 2
-          }
-        ]
-      },
-      {
         "numero": "89",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
@@ -581,6 +555,46 @@ window.DATOS_LOTOPRO = {
             "id": "quiniela_leidsa",
             "pos": "1ra",
             "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "16",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 10:00 AM (2da) ➔ New Jersey 1:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "Anguila 10:00 AM",
+            "id": "anguila_10am",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New Jersey 1:00 PM",
+            "id": "new_jersey_dia",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "35",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ Lotería Nacional 9:00 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Lotería Nacional 9:00 PM",
+            "id": "loteria_nacional",
+            "pos": "3ra",
+            "premio_index": 3
           }
         ]
       },
@@ -770,16 +784,14 @@ window.DATOS_LOTOPRO = {
         "afinidad_vaiven": "94.0%",
         "foco_recomendado": "[56] o [05] en 1ra",
         "estado_sorteo": "finalizado",
-        "estado_radar": "🎯 ¡IMPACTO! (LoteDom 12:00 PM: 05 en 3ra)",
-        "color_estado": "#10b981",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
         "premios_hoy": [
-          16,
-          44,
-          5
+          11,
+          35,
+          60
         ],
-        "aciertos": [
-          "LoteDom 12:00 PM: 05 en 3ra"
-        ]
+        "aciertos": []
       },
       {
         "id": "la_suerte_dia",
@@ -876,16 +888,14 @@ window.DATOS_LOTOPRO = {
         "afinidad_vaiven": "94.0%",
         "foco_recomendado": "[56] o [05] en 1ra",
         "estado_sorteo": "finalizado",
-        "estado_radar": "🎯 ¡IMPACTO! (LoteDom 12:00 PM: 05 en 3ra)",
-        "color_estado": "#10b981",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
         "premios_hoy": [
-          16,
-          44,
-          5
+          11,
+          35,
+          60
         ],
-        "aciertos": [
-          "LoteDom 12:00 PM: 05 en 3ra"
-        ]
+        "aciertos": []
       },
       {
         "id": "la_suerte_dia",
@@ -918,32 +928,6 @@ window.DATOS_LOTOPRO = {
     "sorteos_evaluados": "18 / 20",
     "ecos_detectados": [
       {
-        "numero": "16",
-        "repeticiones": 3,
-        "tipo": "Cadena Ondular Expansiva",
-        "detalle": "Anguila 10:00 AM (2da) ➔ LoteDom 12:00 PM (1ra) ➔ New Jersey 1:00 PM (2da)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "New Jersey 1:00 PM",
-            "id": "new_jersey_dia",
-            "pos": "2da",
-            "premio_index": 2
-          }
-        ]
-      },
-      {
         "numero": "89",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
@@ -1012,6 +996,46 @@ window.DATOS_LOTOPRO = {
             "id": "quiniela_leidsa",
             "pos": "1ra",
             "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "16",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 10:00 AM (2da) ➔ New Jersey 1:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "Anguila 10:00 AM",
+            "id": "anguila_10am",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New Jersey 1:00 PM",
+            "id": "new_jersey_dia",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "35",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ Lotería Nacional 9:00 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Lotería Nacional 9:00 PM",
+            "id": "loteria_nacional",
+            "pos": "3ra",
+            "premio_index": 3
           }
         ]
       },
@@ -1201,16 +1225,14 @@ window.DATOS_LOTOPRO = {
         "afinidad_vaiven": "94.0%",
         "foco_recomendado": "[56] o [05] en 1ra",
         "estado_sorteo": "finalizado",
-        "estado_radar": "🎯 ¡IMPACTO! (LoteDom 12:00 PM: 05 en 3ra)",
-        "color_estado": "#10b981",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
         "premios_hoy": [
-          16,
-          44,
-          5
+          11,
+          35,
+          60
         ],
-        "aciertos": [
-          "LoteDom 12:00 PM: 05 en 3ra"
-        ]
+        "aciertos": []
       },
       {
         "id": "la_suerte_dia",
@@ -1307,16 +1329,14 @@ window.DATOS_LOTOPRO = {
         "afinidad_vaiven": "94.0%",
         "foco_recomendado": "[56] o [05] en 1ra",
         "estado_sorteo": "finalizado",
-        "estado_radar": "🎯 ¡IMPACTO! (LoteDom 12:00 PM: 05 en 3ra)",
-        "color_estado": "#10b981",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
         "premios_hoy": [
-          16,
-          44,
-          5
+          11,
+          35,
+          60
         ],
-        "aciertos": [
-          "LoteDom 12:00 PM: 05 en 3ra"
-        ]
+        "aciertos": []
       },
       {
         "id": "la_suerte_dia",
