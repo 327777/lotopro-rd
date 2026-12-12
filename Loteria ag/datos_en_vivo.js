@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-12",
   "fecha_ayer": "2026-12-11",
-  "actualizado_a_las": "02:50 PM",
+  "actualizado_a_las": "03:40 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -35,9 +35,14 @@ window.DATOS_LOTOPRO = {
       "dias_activo": 2,
       "max_dias_ciclo": 5,
       "objetivo": "Ruptura en 1ra Mayor en Cualquier Sorteo Oficial",
-      "rompio_en_1ra": false,
-      "detalle_ruptura": null,
-      "estado": "En Maduración Activa (Día 2 de 5)"
+      "rompio_en_1ra": true,
+      "detalle_ruptura": {
+        "loteria_id": "ny_tarde",
+        "loteria_nombre": "New York 2:30 PM",
+        "fecha": "12/12/2026",
+        "numero_ganador": "46"
+      },
+      "estado": "¡OBJETIVO CUMPLIDO! Rompió 46 en 1ra en New York 2:30 PM"
     }
   },
   "sorteos_ayer": [
@@ -346,8 +351,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Extranjeras",
       "tanda": "Tarde",
       "hora": "2:30 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        46,
+        28,
+        73
+      ]
     },
     {
       "id": "la_suerte_tarde",
@@ -446,9 +455,9 @@ window.DATOS_LOTOPRO = {
       "05",
       "46"
     ],
-    "presion_acumulada_pct": 79.4,
-    "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "9 / 20",
+    "presion_acumulada_pct": 99.4,
+    "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
+    "sorteos_evaluados": "10 / 20",
     "ecos_detectados": [
       {
         "numero": "83",
@@ -487,6 +496,26 @@ window.DATOS_LOTOPRO = {
             "id": "quiniela_real",
             "pos": "2da",
             "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "73",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Primera 12:00 PM (1ra) ➔ New York 2:30 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "La Primera 12:00 PM",
+            "id": "la_primera_dia",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
+            "pos": "3ra",
+            "premio_index": 3
           }
         ]
       },
@@ -532,7 +561,7 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [05 × 46] y Quiniela [05] / [46]",
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -545,12 +574,18 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[05] o [46] Directo en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🔥 VENTANA CRÍTICA ACTIVA (Próximo)",
-        "color_estado": "#f59e0b",
-        "premios_hoy": [],
-        "aciertos": []
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
+        "estado_sorteo": "finalizado",
+        "estado_radar": "🎯 ¡IMPACTO! (New York 2:30 PM: 46 en 1ra)",
+        "color_estado": "#10b981",
+        "premios_hoy": [
+          46,
+          28,
+          73
+        ],
+        "aciertos": [
+          "New York 2:30 PM: 46 en 1ra"
+        ]
       },
       {
         "id": "gana_mas",
@@ -624,7 +659,7 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [05 × 46] y Quiniela [05] / [46]",
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -637,12 +672,18 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[05] o [46] Directo en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🔥 VENTANA CRÍTICA ACTIVA (Próximo)",
-        "color_estado": "#f59e0b",
-        "premios_hoy": [],
-        "aciertos": []
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
+        "estado_sorteo": "finalizado",
+        "estado_radar": "🎯 ¡IMPACTO! (New York 2:30 PM: 46 en 1ra)",
+        "color_estado": "#10b981",
+        "premios_hoy": [
+          46,
+          28,
+          73
+        ],
+        "aciertos": [
+          "New York 2:30 PM: 46 en 1ra"
+        ]
       },
       {
         "id": "gana_mas",
@@ -709,7 +750,7 @@ window.DATOS_LOTOPRO = {
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [05 × 46] en 1ra, la presión acumulada alcanza el 79.4%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "¡CONFIRMACIÓN DE VAIVÉN EN VIVO! La combinación de alta frecuencia [05 × 46] registró doble impacto en el mediodía: el 46 reventó en 1ra (LoteDom 12:00 PM) y rebotó en 2da (La Suerte 12:30 PM). Por atracción directa de jaladera (46 ➔ 05), la presión residual se concentra con máxima fuerza en el 05 para romper en 1ra o completar el Palé oficial en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   },
   "radar_vaiven_top6": {
     "activo": true,
@@ -717,9 +758,9 @@ window.DATOS_LOTOPRO = {
       "05",
       "46"
     ],
-    "presion_acumulada_pct": 79.4,
-    "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "9 / 20",
+    "presion_acumulada_pct": 99.4,
+    "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
+    "sorteos_evaluados": "10 / 20",
     "ecos_detectados": [
       {
         "numero": "83",
@@ -758,6 +799,26 @@ window.DATOS_LOTOPRO = {
             "id": "quiniela_real",
             "pos": "2da",
             "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "73",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Primera 12:00 PM (1ra) ➔ New York 2:30 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "La Primera 12:00 PM",
+            "id": "la_primera_dia",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
+            "pos": "3ra",
+            "premio_index": 3
           }
         ]
       },
@@ -803,7 +864,7 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [05 × 46] y Quiniela [05] / [46]",
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -816,12 +877,18 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[05] o [46] Directo en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🔥 VENTANA CRÍTICA ACTIVA (Próximo)",
-        "color_estado": "#f59e0b",
-        "premios_hoy": [],
-        "aciertos": []
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
+        "estado_sorteo": "finalizado",
+        "estado_radar": "🎯 ¡IMPACTO! (New York 2:30 PM: 46 en 1ra)",
+        "color_estado": "#10b981",
+        "premios_hoy": [
+          46,
+          28,
+          73
+        ],
+        "aciertos": [
+          "New York 2:30 PM: 46 en 1ra"
+        ]
       },
       {
         "id": "gana_mas",
@@ -895,7 +962,7 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [05 × 46] y Quiniela [05] / [46]",
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -908,12 +975,18 @@ window.DATOS_LOTOPRO = {
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[05] o [46] Directo en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🔥 VENTANA CRÍTICA ACTIVA (Próximo)",
-        "color_estado": "#f59e0b",
-        "premios_hoy": [],
-        "aciertos": []
+        "foco_recomendado": "05 en 1ra y Palé [05 × 46]",
+        "estado_sorteo": "finalizado",
+        "estado_radar": "🎯 ¡IMPACTO! (New York 2:30 PM: 46 en 1ra)",
+        "color_estado": "#10b981",
+        "premios_hoy": [
+          46,
+          28,
+          73
+        ],
+        "aciertos": [
+          "New York 2:30 PM: 46 en 1ra"
+        ]
       },
       {
         "id": "gana_mas",
@@ -980,6 +1053,6 @@ window.DATOS_LOTOPRO = {
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [05 × 46] en 1ra, la presión acumulada alcanza el 79.4%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "¡CONFIRMACIÓN DE VAIVÉN EN VIVO! La combinación de alta frecuencia [05 × 46] registró doble impacto en el mediodía: el 46 reventó en 1ra (LoteDom 12:00 PM) y rebotó en 2da (La Suerte 12:30 PM). Por atracción directa de jaladera (46 ➔ 05), la presión residual se concentra con máxima fuerza en el 05 para romper en 1ra o completar el Palé oficial en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   }
 };
