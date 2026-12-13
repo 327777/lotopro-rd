@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-12",
   "fecha_ayer": "2026-12-11",
-  "actualizado_a_las": "08:00 PM",
+  "actualizado_a_las": "08:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -392,9 +392,9 @@ window.DATOS_LOTOPRO = {
       "hora": "7:55 PM",
       "estado": "finalizado",
       "premios": [
-        43,
-        45,
-        84
+        90,
+        27,
+        99
       ]
     },
     {
@@ -476,6 +476,32 @@ window.DATOS_LOTOPRO = {
     "sorteos_evaluados": "14 / 20",
     "ecos_detectados": [
       {
+        "numero": "90",
+        "repeticiones": 3,
+        "tipo": "Cadena Ondular Expansiva",
+        "detalle": "Anguila 10:00 AM (3ra) ➔ Quiniela Real 1:00 PM (2da) ➔ Quiniela Loteka 7:55 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Anguila 10:00 AM",
+            "id": "anguila_10am",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Quiniela Real 1:00 PM",
+            "id": "quiniela_real",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "60",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
@@ -522,26 +548,6 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "90",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Anguila 10:00 AM (3ra) ➔ Quiniela Real 1:00 PM (2da)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "Quiniela Real 1:00 PM",
-            "id": "quiniela_real",
-            "pos": "2da",
-            "premio_index": 2
-          }
-        ]
-      },
-      {
         "numero": "73",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -580,15 +586,29 @@ window.DATOS_LOTOPRO = {
             "premio_index": 2
           }
         ]
+      },
+      {
+        "numero": "27",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Suerte 6:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "La Suerte 6:00 PM",
+            "id": "la_suerte_tarde",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
-      {
-        "numero_disparador": "45",
-        "objetivo_presionado": "46",
-        "tipo": "Encierro Armónico (Sándwich)",
-        "impacto": "El 45 vibró en 1 sorteo(s), encerrando al 46"
-      },
       {
         "numero_disparador": "47",
         "objetivo_presionado": "46",
@@ -614,9 +634,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          43,
-          45,
-          84
+          90,
+          27,
+          99
         ],
         "aciertos": []
       },
@@ -716,9 +736,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          43,
-          45,
-          84
+          90,
+          27,
+          99
         ],
         "aciertos": []
       },
@@ -819,6 +839,32 @@ window.DATOS_LOTOPRO = {
     "sorteos_evaluados": "14 / 20",
     "ecos_detectados": [
       {
+        "numero": "90",
+        "repeticiones": 3,
+        "tipo": "Cadena Ondular Expansiva",
+        "detalle": "Anguila 10:00 AM (3ra) ➔ Quiniela Real 1:00 PM (2da) ➔ Quiniela Loteka 7:55 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Anguila 10:00 AM",
+            "id": "anguila_10am",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Quiniela Real 1:00 PM",
+            "id": "quiniela_real",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "60",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
@@ -865,26 +911,6 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "90",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Anguila 10:00 AM (3ra) ➔ Quiniela Real 1:00 PM (2da)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "Quiniela Real 1:00 PM",
-            "id": "quiniela_real",
-            "pos": "2da",
-            "premio_index": 2
-          }
-        ]
-      },
-      {
         "numero": "73",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -923,15 +949,29 @@ window.DATOS_LOTOPRO = {
             "premio_index": 2
           }
         ]
+      },
+      {
+        "numero": "27",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Suerte 6:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "La Suerte 6:00 PM",
+            "id": "la_suerte_tarde",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
-      {
-        "numero_disparador": "45",
-        "objetivo_presionado": "46",
-        "tipo": "Encierro Armónico (Sándwich)",
-        "impacto": "El 45 vibró en 1 sorteo(s), encerrando al 46"
-      },
       {
         "numero_disparador": "47",
         "objetivo_presionado": "46",
@@ -957,9 +997,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          43,
-          45,
-          84
+          90,
+          27,
+          99
         ],
         "aciertos": []
       },
@@ -1059,9 +1099,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          43,
-          45,
-          84
+          90,
+          27,
+          99
         ],
         "aciertos": []
       },
