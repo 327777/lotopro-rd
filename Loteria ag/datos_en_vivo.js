@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-15",
   "fecha_ayer": "2026-12-14",
-  "actualizado_a_las": "08:00 PM",
+  "actualizado_a_las": "08:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -387,9 +387,9 @@ window.DATOS_LOTOPRO = {
       "hora": "7:55 PM",
       "estado": "finalizado",
       "premios": [
-        45,
-        91,
-        57
+        67,
+        15,
+        5
       ]
     },
     {
@@ -601,26 +601,6 @@ window.DATOS_LOTOPRO = {
             "premio_index": 1
           }
         ]
-      },
-      {
-        "numero": "91",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "New Jersey 1:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (2da)",
-        "loterias": [
-          {
-            "loteria": "New Jersey 1:00 PM",
-            "id": "new_jersey_dia",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
-            "pos": "2da",
-            "premio_index": 2
-          }
-        ]
       }
     ],
     "presiones_vectoriales": [
@@ -629,6 +609,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "40",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 39 vibró en 1 sorteo(s), encerrando al 40"
+      },
+      {
+        "numero_disparador": "05",
+        "objetivo_presionado": "50",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 05 rompió hoy, activando tracción directa hacia el 50"
       }
     ],
     "top4_estrategicas": [
@@ -643,9 +629,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          45,
-          91,
-          57
+          67,
+          15,
+          5
         ],
         "aciertos": []
       },
@@ -743,9 +729,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          45,
-          91,
-          57
+          67,
+          15,
+          5
         ],
         "aciertos": []
       },
@@ -974,26 +960,6 @@ window.DATOS_LOTOPRO = {
             "premio_index": 1
           }
         ]
-      },
-      {
-        "numero": "91",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "New Jersey 1:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (2da)",
-        "loterias": [
-          {
-            "loteria": "New Jersey 1:00 PM",
-            "id": "new_jersey_dia",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
-            "pos": "2da",
-            "premio_index": 2
-          }
-        ]
       }
     ],
     "presiones_vectoriales": [
@@ -1002,6 +968,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "40",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 39 vibró en 1 sorteo(s), encerrando al 40"
+      },
+      {
+        "numero_disparador": "05",
+        "objetivo_presionado": "50",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 05 rompió hoy, activando tracción directa hacia el 50"
       }
     ],
     "top4_estrategicas": [
@@ -1016,9 +988,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          45,
-          91,
-          57
+          67,
+          15,
+          5
         ],
         "aciertos": []
       },
@@ -1116,9 +1088,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          45,
-          91,
-          57
+          67,
+          15,
+          5
         ],
         "aciertos": []
       },
