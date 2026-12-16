@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-15",
   "fecha_ayer": "2026-12-14",
-  "actualizado_a_las": "10:10 PM",
+  "actualizado_a_las": "11:00 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -463,8 +463,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Extranjeras",
       "tanda": "Noche",
       "hora": "10:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        92,
+        3,
+        31
+      ]
     },
     {
       "id": "ny_noche",
@@ -482,15 +486,15 @@ window.DATOS_LOTOPRO = {
       "50",
       "40"
     ],
-    "presion_acumulada_pct": 93.8,
+    "presion_acumulada_pct": 95.4,
     "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "18 / 20",
+    "sorteos_evaluados": "19 / 20",
     "ecos_detectados": [
       {
         "numero": "03",
-        "repeticiones": 3,
+        "repeticiones": 4,
         "tipo": "Cadena Ondular Expansiva",
-        "detalle": "Anguila 10:00 AM (2da) ➔ New Jersey 1:00 PM (2da) ➔ Anguila 6:00 PM (1ra)",
+        "detalle": "Anguila 10:00 AM (2da) ➔ New Jersey 1:00 PM (2da) ➔ Anguila 6:00 PM (1ra) ➔ Florida 10:00 PM (2da)",
         "loterias": [
           {
             "loteria": "Anguila 10:00 AM",
@@ -509,6 +513,12 @@ window.DATOS_LOTOPRO = {
             "id": "anguila_6pm",
             "pos": "1ra",
             "premio_index": 1
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
+            "pos": "2da",
+            "premio_index": 2
           }
         ]
       },
@@ -913,7 +923,7 @@ window.DATOS_LOTOPRO = {
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [50 × 40] en 1ra, la presión acumulada alcanza el 93.8%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [50 × 40] en 1ra, la presión acumulada alcanza el 95.4%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   },
   "radar_vaiven_top6": {
     "activo": true,
@@ -921,15 +931,15 @@ window.DATOS_LOTOPRO = {
       "50",
       "40"
     ],
-    "presion_acumulada_pct": 93.8,
+    "presion_acumulada_pct": 95.4,
     "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "18 / 20",
+    "sorteos_evaluados": "19 / 20",
     "ecos_detectados": [
       {
         "numero": "03",
-        "repeticiones": 3,
+        "repeticiones": 4,
         "tipo": "Cadena Ondular Expansiva",
-        "detalle": "Anguila 10:00 AM (2da) ➔ New Jersey 1:00 PM (2da) ➔ Anguila 6:00 PM (1ra)",
+        "detalle": "Anguila 10:00 AM (2da) ➔ New Jersey 1:00 PM (2da) ➔ Anguila 6:00 PM (1ra) ➔ Florida 10:00 PM (2da)",
         "loterias": [
           {
             "loteria": "Anguila 10:00 AM",
@@ -948,6 +958,12 @@ window.DATOS_LOTOPRO = {
             "id": "anguila_6pm",
             "pos": "1ra",
             "premio_index": 1
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
+            "pos": "2da",
+            "premio_index": 2
           }
         ]
       },
@@ -1352,6 +1368,6 @@ window.DATOS_LOTOPRO = {
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [50 × 40] en 1ra, la presión acumulada alcanza el 93.8%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [50 × 40] en 1ra, la presión acumulada alcanza el 95.4%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   }
 };
