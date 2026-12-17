@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-16",
   "fecha_ayer": "2026-12-15",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        51,
-        28,
-        27
+        37,
+        70,
+        7
       ]
     },
     {
@@ -539,10 +539,30 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "27",
+        "numero": "70",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
-        "detalle": "LoteDom 12:00 PM (3ra) ➔ Quiniela Leidsa 8:55 PM (1ra)",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ New Jersey 1:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New Jersey 1:00 PM",
+            "id": "new_jersey_dia",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "07",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (3ra) ➔ Lotería Nacional 9:00 PM (2da)",
         "loterias": [
           {
             "loteria": "LoteDom 12:00 PM",
@@ -551,10 +571,10 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           },
           {
-            "loteria": "Quiniela Leidsa 8:55 PM",
-            "id": "quiniela_leidsa",
-            "pos": "1ra",
-            "premio_index": 1
+            "loteria": "Lotería Nacional 9:00 PM",
+            "id": "loteria_nacional",
+            "pos": "2da",
+            "premio_index": 2
           }
         ]
       },
@@ -787,9 +807,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          51,
-          28,
-          27
+          37,
+          70,
+          7
         ],
         "aciertos": []
       },
@@ -891,9 +911,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          51,
-          28,
-          27
+          37,
+          70,
+          7
         ],
         "aciertos": []
       },
@@ -980,10 +1000,30 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "27",
+        "numero": "70",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
-        "detalle": "LoteDom 12:00 PM (3ra) ➔ Quiniela Leidsa 8:55 PM (1ra)",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ New Jersey 1:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "New Jersey 1:00 PM",
+            "id": "new_jersey_dia",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "07",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (3ra) ➔ Lotería Nacional 9:00 PM (2da)",
         "loterias": [
           {
             "loteria": "LoteDom 12:00 PM",
@@ -992,10 +1032,10 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           },
           {
-            "loteria": "Quiniela Leidsa 8:55 PM",
-            "id": "quiniela_leidsa",
-            "pos": "1ra",
-            "premio_index": 1
+            "loteria": "Lotería Nacional 9:00 PM",
+            "id": "loteria_nacional",
+            "pos": "2da",
+            "premio_index": 2
           }
         ]
       },
@@ -1228,9 +1268,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          51,
-          28,
-          27
+          37,
+          70,
+          7
         ],
         "aciertos": []
       },
@@ -1332,9 +1372,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          51,
-          28,
-          27
+          37,
+          70,
+          7
         ],
         "aciertos": []
       },
