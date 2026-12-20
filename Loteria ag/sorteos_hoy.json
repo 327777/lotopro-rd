@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-12-19",
   "fecha_ayer": "2026-12-18",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        22,
-        40,
-        95
+        97,
+        29,
+        22
       ]
     },
     {
@@ -533,6 +533,26 @@
         ]
       },
       {
+        "numero": "29",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ Lotería Nacional 9:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Lotería Nacional 9:00 PM",
+            "id": "loteria_nacional",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "93",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -714,9 +734,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          40,
-          95
+          97,
+          29,
+          22
         ],
         "aciertos": []
       },
@@ -818,9 +838,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          40,
-          95
+          97,
+          29,
+          22
         ],
         "aciertos": []
       },
@@ -901,6 +921,26 @@
         ]
       },
       {
+        "numero": "29",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ Lotería Nacional 9:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Lotería Nacional 9:00 PM",
+            "id": "loteria_nacional",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "93",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1082,9 +1122,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          40,
-          95
+          97,
+          29,
+          22
         ],
         "aciertos": []
       },
@@ -1186,9 +1226,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          22,
-          40,
-          95
+          97,
+          29,
+          22
         ],
         "aciertos": []
       },
