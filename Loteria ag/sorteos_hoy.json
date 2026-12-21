@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-12-21",
   "fecha_ayer": "2026-12-20",
-  "actualizado_a_las": "03:40 PM",
+  "actualizado_a_las": "06:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -35,9 +35,14 @@
       "dias_activo": 2,
       "max_dias_ciclo": 5,
       "objetivo": "Ruptura en 1ra Mayor en Cualquier Sorteo Oficial",
-      "rompio_en_1ra": false,
-      "detalle_ruptura": null,
-      "estado": "En Maduración Activa (Día 2 de 5)"
+      "rompio_en_1ra": true,
+      "detalle_ruptura": {
+        "loteria_id": "anguila_6pm",
+        "loteria_nombre": "Anguila 6:00 PM",
+        "fecha": "21/12/2026",
+        "numero_ganador": "08"
+      },
+      "estado": "¡OBJETIVO CUMPLIDO! Rompió 08 en 1ra en Anguila 6:00 PM"
     }
   },
   "sorteos_ayer": [
@@ -359,8 +364,12 @@
       "categoria": "Dominicanas",
       "tanda": "Tarde",
       "hora": "6:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        67,
+        32,
+        46
+      ]
     },
     {
       "id": "anguila_6pm",
@@ -368,8 +377,12 @@
       "categoria": "Anguila",
       "tanda": "Tarde",
       "hora": "6:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        8,
+        93,
+        20
+      ]
     },
     {
       "id": "quiniela_loteka",
@@ -450,9 +463,9 @@
       "39",
       "08"
     ],
-    "presion_acumulada_pct": 81.0,
-    "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "10 / 20",
+    "presion_acumulada_pct": 99.4,
+    "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
+    "sorteos_evaluados": "12 / 20",
     "ecos_detectados": [
       {
         "numero": "16",
@@ -519,6 +532,46 @@
             "premio_index": 1
           }
         ]
+      },
+      {
+        "numero": "32",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Suerte 12:30 PM (2da) ➔ La Suerte 6:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "La Suerte 12:30 PM",
+            "id": "la_suerte_dia",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "La Suerte 6:00 PM",
+            "id": "la_suerte_tarde",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "08",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Florida 1:30 PM (2da) ➔ Anguila 6:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Florida 1:30 PM",
+            "id": "florida_dia",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Anguila 6:00 PM",
+            "id": "anguila_6pm",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
@@ -533,6 +586,12 @@
         "objetivo_presionado": "08",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 09 vibró en 1 sorteo(s), encerrando al 08"
+      },
+      {
+        "numero_disparador": "93",
+        "objetivo_presionado": "39",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 93 rompió hoy, activando tracción directa hacia el 39"
       }
     ],
     "top4_estrategicas": [
@@ -542,7 +601,7 @@
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [39 × 08] y Quiniela [39] / [08]",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -555,7 +614,7 @@
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[39] o [08] Directo en 1ra",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "finalizado",
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
@@ -638,7 +697,7 @@
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [39 × 08] y Quiniela [39] / [08]",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -651,7 +710,7 @@
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[39] o [08] Directo en 1ra",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "finalizado",
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
@@ -727,7 +786,7 @@
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [39 × 08] en 1ra, la presión acumulada alcanza el 81.0%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "¡CONFIRMACIÓN DE VAIVÉN EN VIVO! La combinación de alta frecuencia [39 × 08] registró doble impacto en el mediodía: el 08 reventó en 1ra (LoteDom 12:00 PM) y rebotó en 2da (La Suerte 12:30 PM). Por atracción directa de jaladera (08 ➔ 39), la presión residual se concentra con máxima fuerza en el 39 para romper en 1ra o completar el Palé oficial en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   },
   "radar_vaiven_top6": {
     "activo": true,
@@ -735,9 +794,9 @@
       "39",
       "08"
     ],
-    "presion_acumulada_pct": 81.0,
-    "fase_onda": "VENTANA CRÍTICA DE RUPTURA",
-    "sorteos_evaluados": "10 / 20",
+    "presion_acumulada_pct": 99.4,
+    "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
+    "sorteos_evaluados": "12 / 20",
     "ecos_detectados": [
       {
         "numero": "16",
@@ -804,6 +863,46 @@
             "premio_index": 1
           }
         ]
+      },
+      {
+        "numero": "32",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Suerte 12:30 PM (2da) ➔ La Suerte 6:00 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "La Suerte 12:30 PM",
+            "id": "la_suerte_dia",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "La Suerte 6:00 PM",
+            "id": "la_suerte_tarde",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "08",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Florida 1:30 PM (2da) ➔ Anguila 6:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Florida 1:30 PM",
+            "id": "florida_dia",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Anguila 6:00 PM",
+            "id": "anguila_6pm",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
@@ -818,6 +917,12 @@
         "objetivo_presionado": "08",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 09 vibró en 1 sorteo(s), encerrando al 08"
+      },
+      {
+        "numero_disparador": "93",
+        "objetivo_presionado": "39",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 93 rompió hoy, activando tracción directa hacia el 39"
       }
     ],
     "top4_estrategicas": [
@@ -827,7 +932,7 @@
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [39 × 08] y Quiniela [39] / [08]",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -840,7 +945,7 @@
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[39] o [08] Directo en 1ra",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "finalizado",
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
@@ -923,7 +1028,7 @@
         "rol_estrategico": "Especialista en Palé y 1ra",
         "record_historico": "Generadora de Palé Directo Oficial",
         "afinidad_vaiven": "98.3%",
-        "foco_recomendado": "Palé [39 × 08] y Quiniela [39] / [08]",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "proximo",
         "estado_radar": "⚡ EN CONCENTRACIÓN NOCTURNA",
         "color_estado": "#a855f7",
@@ -936,7 +1041,7 @@
         "rol_estrategico": "Líder 100% en 1ra (Mayor)",
         "record_historico": "100% efectividad histórica en 1ra",
         "afinidad_vaiven": "97.8%",
-        "foco_recomendado": "[39] o [08] Directo en 1ra",
+        "foco_recomendado": "39 en 1ra y Palé [39 × 08]",
         "estado_sorteo": "finalizado",
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
@@ -1012,6 +1117,6 @@
         "aciertos": []
       }
     ],
-    "diagnostico_algoritmo": "El patrón de vaivén matutino ha quedado matemáticamente demostrado con la duplicación del 79 (LoteDom 12:00 PM y La Suerte 12:30 PM) y la propagación en cadena del 69. Al no haber salido aún la Pareja Maestra [39 × 08] en 1ra, la presión acumulada alcanza el 81.0%, focalizando el punto de ruptura en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
+    "diagnostico_algoritmo": "¡CONFIRMACIÓN DE VAIVÉN EN VIVO! La combinación de alta frecuencia [39 × 08] registró doble impacto en el mediodía: el 08 reventó en 1ra (LoteDom 12:00 PM) y rebotó en 2da (La Suerte 12:30 PM). Por atracción directa de jaladera (08 ➔ 39), la presión residual se concentra con máxima fuerza en el 39 para romper en 1ra o completar el Palé oficial en New York Tarde (2:30 PM) y Quiniela Loteka (7:55 PM)."
   }
 }
