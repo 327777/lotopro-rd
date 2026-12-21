@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-12-20",
   "fecha_ayer": "2026-12-19",
-  "actualizado_a_las": "08:00 PM",
+  "actualizado_a_las": "08:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -383,9 +383,9 @@
       "hora": "7:55 PM",
       "estado": "finalizado",
       "premios": [
-        81,
-        78,
-        93
+        24,
+        22,
+        98
       ]
     },
     {
@@ -513,26 +513,6 @@
         ]
       },
       {
-        "numero": "93",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Anguila 10:00 AM (3ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
-            "pos": "3ra",
-            "premio_index": 3
-          }
-        ]
-      },
-      {
         "numero": "36",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -547,6 +527,26 @@
           {
             "loteria": "La Suerte 12:30 PM",
             "id": "la_suerte_dia",
+            "pos": "3ra",
+            "premio_index": 3
+          }
+        ]
+      },
+      {
+        "numero": "98",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Suerte 12:30 PM (1ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "La Suerte 12:30 PM",
+            "id": "la_suerte_dia",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
             "pos": "3ra",
             "premio_index": 3
           }
@@ -659,9 +659,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          81,
-          78,
-          93
+          24,
+          22,
+          98
         ],
         "aciertos": []
       },
@@ -759,9 +759,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          81,
-          78,
-          93
+          24,
+          22,
+          98
         ],
         "aciertos": []
       },
@@ -906,26 +906,6 @@
         ]
       },
       {
-        "numero": "93",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Anguila 10:00 AM (3ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
-            "pos": "3ra",
-            "premio_index": 3
-          }
-        ]
-      },
-      {
         "numero": "36",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -940,6 +920,26 @@
           {
             "loteria": "La Suerte 12:30 PM",
             "id": "la_suerte_dia",
+            "pos": "3ra",
+            "premio_index": 3
+          }
+        ]
+      },
+      {
+        "numero": "98",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Suerte 12:30 PM (1ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "La Suerte 12:30 PM",
+            "id": "la_suerte_dia",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
             "pos": "3ra",
             "premio_index": 3
           }
@@ -1052,9 +1052,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          81,
-          78,
-          93
+          24,
+          22,
+          98
         ],
         "aciertos": []
       },
@@ -1152,9 +1152,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          81,
-          78,
-          93
+          24,
+          22,
+          98
         ],
         "aciertos": []
       },
