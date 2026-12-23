@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-22",
   "fecha_ayer": "2026-12-21",
-  "actualizado_a_las": "08:10 PM",
+  "actualizado_a_las": "09:00 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -416,8 +416,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Dominicanas",
       "tanda": "Noche",
       "hora": "8:55 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        40,
+        70,
+        53
+      ]
     },
     {
       "id": "loteria_nacional",
@@ -434,8 +438,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Dominicanas",
       "tanda": "Noche",
       "hora": "9:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        8,
+        95,
+        83
+      ]
     },
     {
       "id": "anguila_9pm",
@@ -473,7 +481,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "14 / 20",
+    "sorteos_evaluados": "16 / 20",
     "ecos_detectados": [
       {
         "numero": "99",
@@ -518,6 +526,26 @@ window.DATOS_LOTOPRO = {
             "id": "ny_tarde",
             "pos": "2da",
             "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "83",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 10:00 AM (2da) ➔ Real 9:00 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "Anguila 10:00 AM",
+            "id": "anguila_10am",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Real 9:00 PM",
+            "id": "real_noche",
+            "pos": "3ra",
+            "premio_index": 3
           }
         ]
       },
@@ -628,6 +656,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "80",
         "tipo": "Flanco Vecino (±1)",
         "impacto": "El 81 vibró en 1 sorteo(s), empujando al 80"
+      },
+      {
+        "numero_disparador": "08",
+        "objetivo_presionado": "80",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 08 rompió hoy, activando tracción directa hacia el 80"
       }
     ],
     "top4_estrategicas": [
@@ -689,10 +723,14 @@ window.DATOS_LOTOPRO = {
         "record_historico": "5 impactos históricos (90 en 1ra)",
         "afinidad_vaiven": "94.5%",
         "foco_recomendado": "[80] o [56] en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🌙 EN ESPERA DE CIERRE",
-        "color_estado": "#6366f1",
-        "premios_hoy": [],
+        "estado_sorteo": "finalizado",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
+        "premios_hoy": [
+          40,
+          70,
+          53
+        ],
         "aciertos": []
       },
       {
@@ -791,10 +829,14 @@ window.DATOS_LOTOPRO = {
         "record_historico": "5 impactos históricos (90 en 1ra)",
         "afinidad_vaiven": "94.5%",
         "foco_recomendado": "[80] o [56] en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🌙 EN ESPERA DE CIERRE",
-        "color_estado": "#6366f1",
-        "premios_hoy": [],
+        "estado_sorteo": "finalizado",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
+        "premios_hoy": [
+          40,
+          70,
+          53
+        ],
         "aciertos": []
       },
       {
@@ -844,7 +886,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "14 / 20",
+    "sorteos_evaluados": "16 / 20",
     "ecos_detectados": [
       {
         "numero": "99",
@@ -889,6 +931,26 @@ window.DATOS_LOTOPRO = {
             "id": "ny_tarde",
             "pos": "2da",
             "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "83",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 10:00 AM (2da) ➔ Real 9:00 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "Anguila 10:00 AM",
+            "id": "anguila_10am",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Real 9:00 PM",
+            "id": "real_noche",
+            "pos": "3ra",
+            "premio_index": 3
           }
         ]
       },
@@ -999,6 +1061,12 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "80",
         "tipo": "Flanco Vecino (±1)",
         "impacto": "El 81 vibró en 1 sorteo(s), empujando al 80"
+      },
+      {
+        "numero_disparador": "08",
+        "objetivo_presionado": "80",
+        "tipo": "Revés Espejo (Virado en 1ra)",
+        "impacto": "El virado 08 rompió hoy, activando tracción directa hacia el 80"
       }
     ],
     "top4_estrategicas": [
@@ -1060,10 +1128,14 @@ window.DATOS_LOTOPRO = {
         "record_historico": "5 impactos históricos (90 en 1ra)",
         "afinidad_vaiven": "94.5%",
         "foco_recomendado": "[80] o [56] en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🌙 EN ESPERA DE CIERRE",
-        "color_estado": "#6366f1",
-        "premios_hoy": [],
+        "estado_sorteo": "finalizado",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
+        "premios_hoy": [
+          40,
+          70,
+          53
+        ],
         "aciertos": []
       },
       {
@@ -1162,10 +1234,14 @@ window.DATOS_LOTOPRO = {
         "record_historico": "5 impactos históricos (90 en 1ra)",
         "afinidad_vaiven": "94.5%",
         "foco_recomendado": "[80] o [56] en 1ra",
-        "estado_sorteo": "proximo",
-        "estado_radar": "🌙 EN ESPERA DE CIERRE",
-        "color_estado": "#6366f1",
-        "premios_hoy": [],
+        "estado_sorteo": "finalizado",
+        "estado_radar": "FINALIZADO (Inercia Transferida)",
+        "color_estado": "#94a3b8",
+        "premios_hoy": [
+          40,
+          70,
+          53
+        ],
         "aciertos": []
       },
       {
