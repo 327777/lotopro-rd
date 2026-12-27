@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-26",
   "fecha_ayer": "2026-12-25",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -149,9 +149,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        35,
-        73,
-        47
+        41,
+        47,
+        43
       ]
     },
     {
@@ -380,19 +380,13 @@ window.DATOS_LOTOPRO = {
     "ecos_detectados": [
       {
         "numero": "73",
-        "repeticiones": 3,
-        "tipo": "Cadena Ondular Expansiva",
-        "detalle": "Anguila 10:00 AM (2da) ➔ LoteDom 12:00 PM (2da) ➔ Quiniela Real 1:00 PM (2da)",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 10:00 AM (2da) ➔ Quiniela Real 1:00 PM (2da)",
         "loterias": [
           {
             "loteria": "Anguila 10:00 AM",
             "id": "anguila_10am",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
             "pos": "2da",
             "premio_index": 2
           },
@@ -445,16 +439,36 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "47",
+        "numero": "41",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
-        "detalle": "LoteDom 12:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "detalle": "LoteDom 12:00 PM (1ra) ➔ Gana Más 2:30 PM (2da)",
         "loterias": [
           {
             "loteria": "LoteDom 12:00 PM",
             "id": "lotedom",
-            "pos": "3ra",
-            "premio_index": 3
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Gana Más 2:30 PM",
+            "id": "gana_mas",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "47",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
           },
           {
             "loteria": "Quiniela Loteka 7:55 PM",
@@ -625,9 +639,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          35,
-          73,
-          47
+          41,
+          47,
+          43
         ],
         "aciertos": []
       },
@@ -729,9 +743,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          35,
-          73,
-          47
+          41,
+          47,
+          43
         ],
         "aciertos": []
       },
@@ -767,19 +781,13 @@ window.DATOS_LOTOPRO = {
     "ecos_detectados": [
       {
         "numero": "73",
-        "repeticiones": 3,
-        "tipo": "Cadena Ondular Expansiva",
-        "detalle": "Anguila 10:00 AM (2da) ➔ LoteDom 12:00 PM (2da) ➔ Quiniela Real 1:00 PM (2da)",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Anguila 10:00 AM (2da) ➔ Quiniela Real 1:00 PM (2da)",
         "loterias": [
           {
             "loteria": "Anguila 10:00 AM",
             "id": "anguila_10am",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
             "pos": "2da",
             "premio_index": 2
           },
@@ -832,16 +840,36 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "47",
+        "numero": "41",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
-        "detalle": "LoteDom 12:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "detalle": "LoteDom 12:00 PM (1ra) ➔ Gana Más 2:30 PM (2da)",
         "loterias": [
           {
             "loteria": "LoteDom 12:00 PM",
             "id": "lotedom",
-            "pos": "3ra",
-            "premio_index": 3
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "Gana Más 2:30 PM",
+            "id": "gana_mas",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
+        "numero": "47",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "LoteDom 12:00 PM (2da) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "loterias": [
+          {
+            "loteria": "LoteDom 12:00 PM",
+            "id": "lotedom",
+            "pos": "2da",
+            "premio_index": 2
           },
           {
             "loteria": "Quiniela Loteka 7:55 PM",
@@ -1012,9 +1040,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          35,
-          73,
-          47
+          41,
+          47,
+          43
         ],
         "aciertos": []
       },
@@ -1116,9 +1144,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          35,
-          73,
-          47
+          41,
+          47,
+          43
         ],
         "aciertos": []
       },
