@@ -22,6 +22,7 @@ ARCHIVO_JSON = os.path.join(DIR_ACTUAL, "sorteos_hoy.json")
 ARCHIVO_JS = os.path.join(DIR_ACTUAL, "datos_en_vivo.js")
 ARCHIVO_HIST = os.path.join(DIR_ACTUAL, "historial_loterias.json")
 ARCHIVO_HIST_JS = os.path.join(DIR_ACTUAL, "datos_historial.js")
+ARCHIVO_AUDITORIA_ADMIN_JS = os.path.join(DIR_ACTUAL, "auditoria_admin.js")
 
 # Mapeo exhaustivo de nombres web a IDs internos.
 # Las búsquedas se ordenan de mayor longitud a menor para evitar colisiones (ej: 'la suerte 6pm' antes de 'la suerte').
@@ -228,6 +229,151 @@ def verificar_impacto_ciclo_maduracion(datos, sid, nombre_sorteo, fecha_dmy, num
                 "numero_ganador": f"{p0:02d}"
             }
 
+def registrar_auditoria_admin_aislada(fecha_iso, pareja_lista, sorteos_lista, preservar_pareja_existente=False):
+    """
+    Módulo 100% aislado para el Panel Admin (auditoria_admin.js).
+    Nunca modifica la pantalla pública del cliente ni detiene el flujo si ocurre algún error.
+    """
+    try:
+        if not fecha_iso or not sorteos_lista:
+            return
+
+        meses = [
+            "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
+            "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"
+        ]
+
+        # Cargar historial existente de auditoria_admin.js si existe
+        registros = []
+        if os.path.exists(ARCHIVO_AUDITORIA_ADMIN_JS):
+            with open(ARCHIVO_AUDITORIA_ADMIN_JS, "r", encoding="utf-8") as f:
+                raw = f.read()
+            idx_eq = raw.find("=")
+            if idx_eq >= 0:
+                json_part = raw[idx_eq + 1:].strip()
+                if json_part.endswith(";"):
+                    json_part = json_part[:-1].strip()
+                cargado = json.loads(json_part)
+                if isinstance(cargado, list):
+                    registros = cargado
+
+        # Si es una recuperación nocturna después de medianoche, conservar la pareja real de ayer ya guardada
+        if preservar_pareja_existente:
+            for r in registros:
+                if r.get("fecha") == fecha_iso and r.get("parejaMaestra"):
+                    import re as _re
+                    nums_p = _re.findall(r"\d{1,2}", r["parejaMaestra"])
+                    if len(nums_p) >= 2:
+                        pareja_lista = [nums_p[0], nums_p[1]]
+                    break
+
+        if not pareja_lista or len(pareja_lista) < 2:
+            return
+
+        p1_int = int(pareja_lista[0])
+        p2_int = int(pareja_lista[1])
+        p1_str = f"{p1_int:02d}"
+        p2_str = f"{p2_int:02d}"
+        pareja_set = {p1_int, p2_int}
+
+        dt = datetime.strptime(fecha_iso, "%Y-%m-%d")
+        fecha_formato = f"{dt.day:02d} {meses[dt.month - 1]} {dt.year}"
+
+        m1 = m2 = m3 = 0
+        pales_count = 0
+        hits_detalle = []
+        eval_count = 0
+
+        for s in sorteos_lista:
+            premios = s.get("premios")
+            nombre = s.get("nombre", "")
+            if not premios or len(premios) < 3:
+                continue
+            eval_count += 1
+            b0, b1, b2 = int(premios[0]), int(premios[1]), int(premios[2])
+            if b0 in pareja_set:
+                m1 += 1
+                hits_detalle.append(f"{nombre}: {b0:02d} en 1ra")
+            if b1 in pareja_set:
+                m2 += 1
+                hits_detalle.append(f"{nombre}: {b1:02d} en 2da")
+            if b2 in pareja_set:
+                m3 += 1
+                hits_detalle.append(f"{nombre}: {b2:02d} en 3ra")
+
+            es_pale = False
+            if p1_int != p2_int:
+                if (p1_int in (b0, b1, b2)) and (p2_int in (b0, b1, b2)):
+                    es_pale = True
+            else:
+                if [b0, b1, b2].count(p1_int) >= 2:
+                    es_pale = True
+
+            if es_pale:
+                pales_count += 1
+                hits_detalle.append(f"🔥 Palé en {nombre} [{p1_str} × {p2_str}]")
+
+        if eval_count == 0:
+            return
+
+        pct = f"{(m1 / eval_count * 100):.1f}%"
+        if pales_count > 0:
+            diag = f"🏆 ¡GOLPE DE PALÉ DIRECTO! ({pales_count} Palé)"
+            diag_clase = "color:#34d399; font-weight:800;"
+        elif m1 >= 2:
+            diag = f"🎯 DOBLE PREMIO MAYOR ({m1} en 1ra)"
+            diag_clase = "color:#34d399; font-weight:800;"
+        elif m1 == 1:
+            diag = "🎯 PREMIO MAYOR CONFIRMADO (1 en 1ra)"
+            diag_clase = "color:#34d399; font-weight:800;"
+        elif m2 >= 1:
+            diag = f"🔵 Rebote Frecuente ({m2} en 2da)"
+            diag_clase = "color:#60a5fa; font-weight:800;"
+        elif m3 >= 1:
+            diag = f"🥉 Presencia en 3ra ({m3} en 3ra)"
+            diag_clase = "color:#fbbf24; font-weight:800;"
+        else:
+            diag = "⚠️ En Observación Gerencial"
+            diag_clase = "color:#fda4af; font-weight:800;"
+
+        nuevo_reg = {
+            "fecha": fecha_iso,
+            "fechaFormato": fecha_formato,
+            "sorteosEvaluados": f"{eval_count} / 20",
+            "parejaMaestra": f"[{p1_str} × {p2_str}]",
+            "maestra1ra": m1,
+            "maestra2da": m2,
+            "maestra3ra": m3,
+            "maestraHitsDetalle": hits_detalle,
+            "maestraRatio": f"{m1} / {eval_count}",
+            "maestraPct": pct,
+            "diagnostico": diag,
+            "diagClase": diag_clase,
+            "cerrado": True
+        }
+
+        reemplazado = False
+        for i, r in enumerate(registros):
+            if r.get("fecha") == fecha_iso:
+                registros[i] = nuevo_reg
+                reemplazado = True
+                break
+        if not reemplazado:
+            registros.insert(0, nuevo_reg)
+
+        registros.sort(key=lambda x: x.get("fecha", ""), reverse=True)
+
+        js_out = (
+            "// Archivo aislado de Auditoría Gerencial LotoPro RD (Solo para Panel Admin)\n"
+            "// Generado y mantenido automáticamente por el robot 24/7 sin afectar la pantalla pública.\n"
+            "window.AUDITORIA_ADMIN_HISTORICA = " + json.dumps(registros, indent=2, ensure_ascii=False) + ";\n"
+        )
+        with open(ARCHIVO_AUDITORIA_ADMIN_JS, "w", encoding="utf-8") as f:
+            f.write(js_out)
+        print(f"📒 Auditoría Admin aislada actualizada: {fecha_iso} ({eval_count}/20, 1ra={m1}, 2da={m2}, 3ra={m3}, Palé={pales_count})")
+    except Exception as e_aud:
+        print(f"Nota auditoría admin aislada (sin impacto en portada): {e_aud}")
+
 def actualizar_todo():
     hora_actual_str = ahora_rd().strftime('%I:%M:%S %p')
     print(f"[{hora_actual_str} RD] 📡 Consultando resultados oficiales en vivo...")
@@ -263,10 +409,13 @@ def actualizar_todo():
                     "premios": s["premios"]
                 })
         # Archivar siempre que haya al menos 1 sorteo finalizado (inmune a feriados y días con pocos sorteos)
+        fecha_cierre_ayer = datos.get("fecha_hoy", "")
+        pareja_cierre_ayer = list(datos.get("jugada_maestra_fija", {}).get("pareja_oficial", []))
         if len(sorteos_ayer) > 0:
             datos["sorteos_ayer"] = sorteos_ayer
+            registrar_auditoria_admin_aislada(fecha_cierre_ayer, pareja_cierre_ayer, sorteos_ayer)
             
-        datos["fecha_ayer"] = datos.get("fecha_hoy", "")
+        datos["fecha_ayer"] = fecha_cierre_ayer
         datos["fecha_hoy"] = hoy_iso
         
         for s in datos.get("sorteos_hoy", []):
@@ -548,6 +697,12 @@ def actualizar_todo():
                         })
                 
                 sincronizar_excel_recientes(sid, nombre_oficial or sid, ayer_dmy, nums)
+                registrar_auditoria_admin_aislada(
+                    datos.get("fecha_ayer", ""),
+                    datos.get("jugada_maestra_fija", {}).get("pareja_oficial", []),
+                    datos.get("sorteos_ayer", []),
+                    preservar_pareja_existente=True
+                )
                 hubo_cambios = True
 
     # 4.5 Respaldo Individual: Consultar URL individual para sorteos cuya hora ya pasó y no salieron en portada
