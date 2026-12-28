@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-27",
   "fecha_ayer": "2026-12-26",
-  "actualizado_a_las": "11:00 PM",
+  "actualizado_a_las": "11:40 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -481,8 +481,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Extranjeras",
       "tanda": "Noche",
       "hora": "10:30 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        29,
+        52,
+        27
+      ]
     }
   ],
   "radar_vaiven_top4": {
@@ -493,7 +497,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "19 / 20",
+    "sorteos_evaluados": "20 / 20",
     "ecos_detectados": [
       {
         "numero": "83",
@@ -516,6 +520,32 @@ window.DATOS_LOTOPRO = {
           {
             "loteria": "Quiniela Leidsa 8:55 PM",
             "id": "quiniela_leidsa",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "29",
+        "repeticiones": 3,
+        "tipo": "Cadena Ondular Expansiva",
+        "detalle": "Real 9:00 PM (2da) ➔ Florida 10:00 PM (3ra) ➔ New York 10:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Real 9:00 PM",
+            "id": "real_noche",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
             "pos": "1ra",
             "premio_index": 1
           }
@@ -682,6 +712,26 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
+        "numero": "52",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Quiniela Loteka 7:55 PM (1ra) ➔ New York 10:30 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
         "numero": "34",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -698,26 +748,6 @@ window.DATOS_LOTOPRO = {
             "id": "anguila_9pm",
             "pos": "2da",
             "premio_index": 2
-          }
-        ]
-      },
-      {
-        "numero": "29",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Real 9:00 PM (2da) ➔ Florida 10:00 PM (3ra)",
-        "loterias": [
-          {
-            "loteria": "Real 9:00 PM",
-            "id": "real_noche",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "Florida 10:00 PM",
-            "id": "florida_noche",
-            "pos": "3ra",
-            "premio_index": 3
           }
         ]
       }
@@ -970,7 +1000,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "19 / 20",
+    "sorteos_evaluados": "20 / 20",
     "ecos_detectados": [
       {
         "numero": "83",
@@ -993,6 +1023,32 @@ window.DATOS_LOTOPRO = {
           {
             "loteria": "Quiniela Leidsa 8:55 PM",
             "id": "quiniela_leidsa",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
+        "numero": "29",
+        "repeticiones": 3,
+        "tipo": "Cadena Ondular Expansiva",
+        "detalle": "Real 9:00 PM (2da) ➔ Florida 10:00 PM (3ra) ➔ New York 10:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Real 9:00 PM",
+            "id": "real_noche",
+            "pos": "2da",
+            "premio_index": 2
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
             "pos": "1ra",
             "premio_index": 1
           }
@@ -1159,6 +1215,26 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
+        "numero": "52",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Quiniela Loteka 7:55 PM (1ra) ➔ New York 10:30 PM (2da)",
+        "loterias": [
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "1ra",
+            "premio_index": 1
+          },
+          {
+            "loteria": "New York 10:30 PM",
+            "id": "ny_noche",
+            "pos": "2da",
+            "premio_index": 2
+          }
+        ]
+      },
+      {
         "numero": "34",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1175,26 +1251,6 @@ window.DATOS_LOTOPRO = {
             "id": "anguila_9pm",
             "pos": "2da",
             "premio_index": 2
-          }
-        ]
-      },
-      {
-        "numero": "29",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Real 9:00 PM (2da) ➔ Florida 10:00 PM (3ra)",
-        "loterias": [
-          {
-            "loteria": "Real 9:00 PM",
-            "id": "real_noche",
-            "pos": "2da",
-            "premio_index": 2
-          },
-          {
-            "loteria": "Florida 10:00 PM",
-            "id": "florida_noche",
-            "pos": "3ra",
-            "premio_index": 3
           }
         ]
       }
