@@ -6,6 +6,7 @@
     <title>LotoPro RD — Panel de Control Interno (Admin)</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <script src="datos_en_vivo.js"></script>
+    <script src="auditoria_admin.js"></script>
     <style>
         :root {
             --bg-base: #060a12;
@@ -1611,27 +1612,38 @@
 
                 sorteosFinalizadosTotales.forEach(s => {
                     const p = s.premios.map(x => parseInt(x, 10));
-                    let aciertosSorteo = [];
+                    let tuvoHitSorteo = false;
 
                     if (parejaMaestraDirecta.includes(p[0])) {
                         maestra1ra++;
-                        aciertosSorteo.push(`${fmt2Adm(p[0])} en 1ra`);
+                        tuvoHitSorteo = true;
+                        maestraHitsDetalle.push(`${s.nombre}: ${fmt2Adm(p[0])} en 1ra`);
                         hitsVivoHtmlList.push(`🎯 <strong>${s.nombre}:</strong> <span style="color:#34d399; font-weight:800;">${fmt2Adm(p[0])} en 1ra (Mayor)</span>`);
                     }
                     if (parejaMaestraDirecta.includes(p[1])) {
                         maestra2da++;
-                        aciertosSorteo.push(`${fmt2Adm(p[1])} en 2da`);
+                        tuvoHitSorteo = true;
+                        maestraHitsDetalle.push(`${s.nombre}: ${fmt2Adm(p[1])} en 2da`);
                         hitsVivoHtmlList.push(`🎯 <strong>${s.nombre}:</strong> <span style="color:#60a5fa; font-weight:800;">${fmt2Adm(p[1])} en 2da (Rebote)</span>`);
                     }
                     if (parejaMaestraDirecta.includes(p[2])) {
                         maestra3ra++;
-                        aciertosSorteo.push(`${fmt2Adm(p[2])} en 3ra`);
+                        tuvoHitSorteo = true;
+                        maestraHitsDetalle.push(`${s.nombre}: ${fmt2Adm(p[2])} en 3ra`);
                         hitsVivoHtmlList.push(`🎯 <strong>${s.nombre}:</strong> <span style="color:#cbd5e1; font-weight:800;">${fmt2Adm(p[2])} en 3ra</span>`);
                     }
 
-                    if (aciertosSorteo.length > 0) {
+                    const esPaleHoy = (parejaMaestraDirecta[0] !== parejaMaestraDirecta[1])
+                        ? (p.includes(parejaMaestraDirecta[0]) && p.includes(parejaMaestraDirecta[1]))
+                        : (p.filter(x => x === parejaMaestraDirecta[0]).length >= 2);
+
+                    if (esPaleHoy) {
+                        maestraHitsDetalle.push(`🔥 Palé en ${s.nombre} [${p1Str} × ${p2Str}]`);
+                        hitsVivoHtmlList.push(`🔥 <strong>¡PALÉ DIRECTO EN ${s.nombre}!</strong> <span style="color:#c084fc; font-weight:900;">[${p1Str} × ${p2Str}]</span>`);
+                    }
+
+                    if (tuvoHitSorteo) {
                         maestraSorteosConHit++;
-                        maestraHitsDetalle.push(`${s.nombre}: ${aciertosSorteo.join(', ')}`);
                     }
                 });
 
@@ -2545,6 +2557,9 @@
 
         function obtenerHistorialAuditoriaGerencial() {
             try {
+                const cloudAdminHist = Array.isArray(window.AUDITORIA_ADMIN_HISTORICA)
+                    ? window.AUDITORIA_ADMIN_HISTORICA
+                    : [];
                 const cloudHist = (datosAppAdmin && Array.isArray(datosAppAdmin.auditoria_historica)) 
                     ? datosAppAdmin.auditoria_historica 
                     : (window.DATOS_LOTOPRO && Array.isArray(window.DATOS_LOTOPRO.auditoria_historica) ? window.DATOS_LOTOPRO.auditoria_historica : []);
@@ -2562,6 +2577,14 @@
                     }
                 });
 
+                if (cloudAdminHist.length > 0) {
+                    cloudAdminHist.forEach(c => {
+                        const idx = lista.findIndex(x => x.fecha === c.fecha);
+                        if (idx < 0) lista.push(c);
+                        else if (c.cerrado) lista[idx] = c;
+                    });
+                }
+
                 if (cloudHist && cloudHist.length > 0) {
                     cloudHist.forEach(c => {
                         const idx = lista.findIndex(x => x.fecha === c.fecha);
@@ -2573,7 +2596,9 @@
                 lista.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || ''));
                 return lista;
             } catch (e) {}
-            return [...HISTORIAL_OFICIAL_BASE];
+            return Array.isArray(window.AUDITORIA_ADMIN_HISTORICA) && window.AUDITORIA_ADMIN_HISTORICA.length > 0
+                ? [...window.AUDITORIA_ADMIN_HISTORICA]
+                : [...HISTORIAL_OFICIAL_BASE];
         }
 
         function guardarHistorialAuditoriaGerencial(hist) {
@@ -2633,7 +2658,9 @@
                     "nacional_9pm": { nombre: "Lotería Nacional 9:00 PM", regex: /nacional/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 },
                     "primera_noche": { nombre: "Primera Noche 8:00 PM", regex: /primera\s*(?:8|noche)/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 },
                     "ny_noche": { nombre: "New York Noche 10:30 PM", regex: /new\s*york\s*(?:10|noche)|ny\s*noche/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 },
-                    "suerte_6pm": { nombre: "La Suerte 6:00 PM", regex: /suerte\s*6/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 }
+                    "suerte_6pm": { nombre: "La Suerte 6:00 PM", regex: /suerte\s*6/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 },
+                    "real_noche": { nombre: "Real 9:00 PM", regex: /real\s*(?:9|noche)/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 },
+                    "new_jersey_dia": { nombre: "New Jersey 1:00 PM", regex: /new\s*jersey|jersey/i, total: 0, p1ra: 0, p2da: 0, p3ra: 0, pale: 0 }
                 };
 
                 let totalAciertosGeneral = 0;
