@@ -50,7 +50,7 @@ jobs:
       - name: Guardar cambios si hay sorteos nuevos
         run: |
           git config --global user.name "LotoPro Bot"
-          git add "Loteria ag/datos_en_vivo.js" "Loteria ag/sorteos_hoy.json" "Loteria ag/historial_loterias.json" "Loteria ag/datos_historial.js" "Loteria ag/Recientes.xlsx" || true
+          git add "Loteria ag/datos_en_vivo.js" "Loteria ag/sorteos_hoy.json" "Loteria ag/historial_loterias.json" "Loteria ag/datos_historial.js" "Loteria ag/Recientes.xlsx" "Loteria ag/auditoria_admin.js" || true
           git diff --staged --quiet || (git commit -m "Auto-actualizacion de sorteos en vivo" && (git pull --rebase origin main && git push || git push || echo "Push omitido por concurrencia"))
 
       - name: Configurar GitHub Pages
