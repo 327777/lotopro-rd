@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-28",
   "fecha_ayer": "2026-12-27",
-  "actualizado_a_las": "10:10 PM",
+  "actualizado_a_las": "11:00 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -468,8 +468,12 @@ window.DATOS_LOTOPRO = {
       "categoria": "Extranjeras",
       "tanda": "Noche",
       "hora": "10:00 PM",
-      "estado": "proximo",
-      "premios": null
+      "estado": "finalizado",
+      "premios": [
+        37,
+        23,
+        79
+      ]
     },
     {
       "id": "ny_noche",
@@ -489,7 +493,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "18 / 20",
+    "sorteos_evaluados": "19 / 20",
     "ecos_detectados": [
       {
         "numero": "61",
@@ -662,6 +666,26 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           }
         ]
+      },
+      {
+        "numero": "37",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Real 9:00 PM (3ra) ➔ Florida 10:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Real 9:00 PM",
+            "id": "real_noche",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
@@ -675,7 +699,7 @@ window.DATOS_LOTOPRO = {
         "numero_disparador": "37",
         "objetivo_presionado": "36",
         "tipo": "Encierro Armónico (Sándwich)",
-        "impacto": "El 37 vibró en 1 sorteo(s), encerrando al 36"
+        "impacto": "El 37 vibró en 2 sorteo(s), encerrando al 36"
       }
     ],
     "top4_estrategicas": [
@@ -900,7 +924,7 @@ window.DATOS_LOTOPRO = {
     ],
     "presion_acumulada_pct": 99.4,
     "fase_onda": "IMPACTO EN 1RA CONFIRMADO",
-    "sorteos_evaluados": "18 / 20",
+    "sorteos_evaluados": "19 / 20",
     "ecos_detectados": [
       {
         "numero": "61",
@@ -1073,6 +1097,26 @@ window.DATOS_LOTOPRO = {
             "premio_index": 3
           }
         ]
+      },
+      {
+        "numero": "37",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "Real 9:00 PM (3ra) ➔ Florida 10:00 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "Real 9:00 PM",
+            "id": "real_noche",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "Florida 10:00 PM",
+            "id": "florida_noche",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
       }
     ],
     "presiones_vectoriales": [
@@ -1086,7 +1130,7 @@ window.DATOS_LOTOPRO = {
         "numero_disparador": "37",
         "objetivo_presionado": "36",
         "tipo": "Encierro Armónico (Sándwich)",
-        "impacto": "El 37 vibró en 1 sorteo(s), encerrando al 36"
+        "impacto": "El 37 vibró en 2 sorteo(s), encerrando al 36"
       }
     ],
     "top4_estrategicas": [
