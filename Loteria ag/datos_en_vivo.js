@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-29",
   "fecha_ayer": "2026-12-28",
-  "actualizado_a_las": "12:00 AM",
+  "actualizado_a_las": "12:40 AM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -99,9 +99,9 @@ window.DATOS_LOTOPRO = {
       "nombre": "New Jersey 1:00 PM",
       "hora": "1:00 PM",
       "premios": [
-        72,
-        51,
-        72
+        75,
+        20,
+        88
       ]
     },
     {
