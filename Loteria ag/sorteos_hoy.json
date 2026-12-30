@@ -1,7 +1,7 @@
 {
   "fecha_hoy": "2026-12-29",
   "fecha_ayer": "2026-12-28",
-  "actualizado_a_las": "08:00 PM",
+  "actualizado_a_las": "08:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -387,9 +387,9 @@
       "hora": "7:55 PM",
       "estado": "finalizado",
       "premios": [
-        12,
-        96,
-        8
+        55,
+        61,
+        13
       ]
     },
     {
@@ -471,28 +471,28 @@
     "sorteos_evaluados": "14 / 20",
     "ecos_detectados": [
       {
-        "numero": "08",
+        "numero": "61",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
-        "detalle": "La Primera 12:00 PM (3ra) ➔ New York 2:30 PM (1ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "detalle": "La Suerte 12:30 PM (1ra) ➔ Anguila 6:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (2da)",
         "loterias": [
           {
-            "loteria": "La Primera 12:00 PM",
-            "id": "la_primera_dia",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "New York 2:30 PM",
-            "id": "ny_tarde",
+            "loteria": "La Suerte 12:30 PM",
+            "id": "la_suerte_dia",
             "pos": "1ra",
             "premio_index": 1
           },
           {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
+            "loteria": "Anguila 6:00 PM",
+            "id": "anguila_6pm",
             "pos": "3ra",
             "premio_index": 3
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "2da",
+            "premio_index": 2
           }
         ]
       },
@@ -543,6 +543,26 @@
         ]
       },
       {
+        "numero": "08",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Primera 12:00 PM (3ra) ➔ New York 2:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "La Primera 12:00 PM",
+            "id": "la_primera_dia",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "91",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -559,26 +579,6 @@
             "id": "new_jersey_dia",
             "pos": "1ra",
             "premio_index": 1
-          }
-        ]
-      },
-      {
-        "numero": "61",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "La Suerte 12:30 PM (1ra) ➔ Anguila 6:00 PM (3ra)",
-        "loterias": [
-          {
-            "loteria": "La Suerte 12:30 PM",
-            "id": "la_suerte_dia",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "Anguila 6:00 PM",
-            "id": "anguila_6pm",
-            "pos": "3ra",
-            "premio_index": 3
           }
         ]
       },
@@ -629,9 +629,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          12,
-          96,
-          8
+          55,
+          61,
+          13
         ],
         "aciertos": []
       },
@@ -729,9 +729,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          12,
-          96,
-          8
+          55,
+          61,
+          13
         ],
         "aciertos": []
       },
@@ -830,28 +830,28 @@
     "sorteos_evaluados": "14 / 20",
     "ecos_detectados": [
       {
-        "numero": "08",
+        "numero": "61",
         "repeticiones": 3,
         "tipo": "Cadena Ondular Expansiva",
-        "detalle": "La Primera 12:00 PM (3ra) ➔ New York 2:30 PM (1ra) ➔ Quiniela Loteka 7:55 PM (3ra)",
+        "detalle": "La Suerte 12:30 PM (1ra) ➔ Anguila 6:00 PM (3ra) ➔ Quiniela Loteka 7:55 PM (2da)",
         "loterias": [
           {
-            "loteria": "La Primera 12:00 PM",
-            "id": "la_primera_dia",
-            "pos": "3ra",
-            "premio_index": 3
-          },
-          {
-            "loteria": "New York 2:30 PM",
-            "id": "ny_tarde",
+            "loteria": "La Suerte 12:30 PM",
+            "id": "la_suerte_dia",
             "pos": "1ra",
             "premio_index": 1
           },
           {
-            "loteria": "Quiniela Loteka 7:55 PM",
-            "id": "quiniela_loteka",
+            "loteria": "Anguila 6:00 PM",
+            "id": "anguila_6pm",
             "pos": "3ra",
             "premio_index": 3
+          },
+          {
+            "loteria": "Quiniela Loteka 7:55 PM",
+            "id": "quiniela_loteka",
+            "pos": "2da",
+            "premio_index": 2
           }
         ]
       },
@@ -902,6 +902,26 @@
         ]
       },
       {
+        "numero": "08",
+        "repeticiones": 2,
+        "tipo": "Eco Gemelo Inmediato",
+        "detalle": "La Primera 12:00 PM (3ra) ➔ New York 2:30 PM (1ra)",
+        "loterias": [
+          {
+            "loteria": "La Primera 12:00 PM",
+            "id": "la_primera_dia",
+            "pos": "3ra",
+            "premio_index": 3
+          },
+          {
+            "loteria": "New York 2:30 PM",
+            "id": "ny_tarde",
+            "pos": "1ra",
+            "premio_index": 1
+          }
+        ]
+      },
+      {
         "numero": "91",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -918,26 +938,6 @@
             "id": "new_jersey_dia",
             "pos": "1ra",
             "premio_index": 1
-          }
-        ]
-      },
-      {
-        "numero": "61",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "La Suerte 12:30 PM (1ra) ➔ Anguila 6:00 PM (3ra)",
-        "loterias": [
-          {
-            "loteria": "La Suerte 12:30 PM",
-            "id": "la_suerte_dia",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "Anguila 6:00 PM",
-            "id": "anguila_6pm",
-            "pos": "3ra",
-            "premio_index": 3
           }
         ]
       },
@@ -988,9 +988,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          12,
-          96,
-          8
+          55,
+          61,
+          13
         ],
         "aciertos": []
       },
@@ -1088,9 +1088,9 @@
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          12,
-          96,
-          8
+          55,
+          61,
+          13
         ],
         "aciertos": []
       },
