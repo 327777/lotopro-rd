@@ -1,7 +1,7 @@
 window.DATOS_LOTOPRO = {
   "fecha_hoy": "2026-12-30",
   "fecha_ayer": "2026-12-29",
-  "actualizado_a_las": "09:10 PM",
+  "actualizado_a_las": "10:10 PM",
   "estadisticas_portal": {
     "usuarios_base": 185,
     "consultas_base": 112,
@@ -257,9 +257,9 @@ window.DATOS_LOTOPRO = {
       "hora": "12:00 PM",
       "estado": "finalizado",
       "premios": [
-        77,
-        37,
-        64
+        59,
+        21,
+        46
       ]
     },
     {
@@ -571,26 +571,6 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "77",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Anguila 10:00 AM (1ra) ➔ LoteDom 12:00 PM (1ra)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
-            "pos": "1ra",
-            "premio_index": 1
-          }
-        ]
-      },
-      {
         "numero": "72",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -743,12 +723,6 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "54",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 53 vibró en 1 sorteo(s), encerrando al 54"
-      },
-      {
-        "numero_disparador": "37",
-        "objetivo_presionado": "73",
-        "tipo": "Revés Espejo (Virado en 1ra)",
-        "impacto": "El virado 37 rompió hoy, activando tracción directa hacia el 73"
       }
     ],
     "top4_estrategicas": [
@@ -831,9 +805,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          77,
-          37,
-          64
+          59,
+          21,
+          46
         ],
         "aciertos": []
       },
@@ -935,9 +909,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          77,
-          37,
-          64
+          59,
+          21,
+          46
         ],
         "aciertos": []
       },
@@ -1056,26 +1030,6 @@ window.DATOS_LOTOPRO = {
         ]
       },
       {
-        "numero": "77",
-        "repeticiones": 2,
-        "tipo": "Eco Gemelo Inmediato",
-        "detalle": "Anguila 10:00 AM (1ra) ➔ LoteDom 12:00 PM (1ra)",
-        "loterias": [
-          {
-            "loteria": "Anguila 10:00 AM",
-            "id": "anguila_10am",
-            "pos": "1ra",
-            "premio_index": 1
-          },
-          {
-            "loteria": "LoteDom 12:00 PM",
-            "id": "lotedom",
-            "pos": "1ra",
-            "premio_index": 1
-          }
-        ]
-      },
-      {
         "numero": "72",
         "repeticiones": 2,
         "tipo": "Eco Gemelo Inmediato",
@@ -1228,12 +1182,6 @@ window.DATOS_LOTOPRO = {
         "objetivo_presionado": "54",
         "tipo": "Encierro Armónico (Sándwich)",
         "impacto": "El 53 vibró en 1 sorteo(s), encerrando al 54"
-      },
-      {
-        "numero_disparador": "37",
-        "objetivo_presionado": "73",
-        "tipo": "Revés Espejo (Virado en 1ra)",
-        "impacto": "El virado 37 rompió hoy, activando tracción directa hacia el 73"
       }
     ],
     "top4_estrategicas": [
@@ -1316,9 +1264,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          77,
-          37,
-          64
+          59,
+          21,
+          46
         ],
         "aciertos": []
       },
@@ -1420,9 +1368,9 @@ window.DATOS_LOTOPRO = {
         "estado_radar": "FINALIZADO (Inercia Transferida)",
         "color_estado": "#94a3b8",
         "premios_hoy": [
-          77,
-          37,
-          64
+          59,
+          21,
+          46
         ],
         "aciertos": []
       },
