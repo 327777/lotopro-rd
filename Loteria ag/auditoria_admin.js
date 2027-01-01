@@ -2,6 +2,21 @@
 // Generado y mantenido automáticamente por el robot 24/7 sin afectar la pantalla pública.
 window.AUDITORIA_ADMIN_HISTORICA = [
   {
+    "fecha": "2026-12-31",
+    "fechaFormato": "31 Diciembre 2026",
+    "sorteosEvaluados": "17 / 20",
+    "parejaMaestra": "[83 × 92]",
+    "maestra1ra": 0,
+    "maestra2da": 0,
+    "maestra3ra": 0,
+    "maestraHitsDetalle": [],
+    "maestraRatio": "0 / 17",
+    "maestraPct": "0.0%",
+    "diagnostico": "⚠️ En Observación Gerencial",
+    "diagClase": "color:#fda4af; font-weight:800;",
+    "cerrado": true
+  },
+  {
     "fecha": "2026-12-30",
     "fechaFormato": "30 Diciembre 2026",
     "sorteosEvaluados": "20 / 20",
